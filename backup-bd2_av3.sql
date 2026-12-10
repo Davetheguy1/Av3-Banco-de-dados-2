@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict a3ArMQlzSvPAHvm7TJXVUtoXvPck8IPqzwz9dAXayWHcukbJR6SitjgNgK4yzsu
+\restrict J4eMaxzuQvCkL5OLG3gdezrHGReseAKJmnniQTK0PzuuYKp1all59ETNyQMlQuW
 
 -- Dumped from database version 17.12 (Debian 17.12-1.pgdg13+1)
 -- Dumped by pg_dump version 17.12 (Debian 17.12-1.pgdg13+1)
@@ -87,6 +87,11 @@ INSERT INTO public."Pessoas" VALUES (12, 'lucas eduardo pires', '1988-05-27', '0
 INSERT INTO public."Pessoas" VALUES (13, 'mariana lopes batista', '1996-02-19', '00000000013', 'PA', '66010000', 'campina', 'belem', '91900000013', '000000130', 'mariana.batista@example.com');
 INSERT INTO public."Pessoas" VALUES (14, 'nicolas cardoso vieira', '1999-09-08', '00000000014', 'MT', '78005000', 'centro norte', 'cuiaba', '65900000014', '000000140', 'nicolas.vieira@example.com');
 INSERT INTO public."Pessoas" VALUES (15, 'olivia ramos duarte', '1992-12-22', '00000000015', 'DF', '70040000', 'asa sul', 'brasilia', '61900000015', '000000150', 'olivia.duarte@example.com');
+INSERT INTO public."Pessoas" VALUES (111, 'beatriz de oliveira', '1994-07-17', '11122233344', 'SC', '88040000', 'itacorubi', 'florianópolis', '48988765432', '112223334', 'Beatriz.Oliveira@Example.com');
+INSERT INTO public."Pessoas" VALUES (112, 'marcelo augusto rocha', '1989-03-26', '22233344455', 'RS', '90020000', 'cidade baixa', 'porto alegre', '5551977654321', '223334445', 'marcelo.rocha@example.com');
+INSERT INTO public."Pessoas" VALUES (113, 'clara mendes', '2001-12-05', '33344455566', 'SC', '88050000', 'coqueiros', 'florianópolis', '48966543210', '334445556', 'CLARA.MENDES@EXAMPLE.COM');
+INSERT INTO public."Pessoas" VALUES (114, 'rafael dos santos', '1996-08-09', '44455566677', 'PR', '80020000', 'alto da xv', 'curitiba', '41955432109', '445556667', 'Rafael.Santos@Example.com');
+INSERT INTO public."Pessoas" VALUES (115, 'fernanda lopes', '1987-01-21', '55566677788', 'DF', '70070000', 'asa norte', 'brasília', '61944321098', '556667778', 'fernanda.lopes@example.com');
 
 
 --
@@ -108,5 +113,5 @@ ALTER TABLE ONLY public."Pessoas"
 -- PostgreSQL database dump complete
 --
 
-\unrestrict a3ArMQlzSvPAHvm7TJXVUtoXvPck8IPqzwz9dAXayWHcukbJR6SitjgNgK4yzsu
+\unrestrict J4eMaxzuQvCkL5OLG3gdezrHGReseAKJmnniQTK0PzuuYKp1all59ETNyQMlQuW
 
